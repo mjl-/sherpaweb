@@ -352,17 +352,17 @@
 	"Ints": [
 		{
 			"Name": "Flags",
-			"Docs": "Flags are an example for int enums.\n",
+			"Docs": "Flags are an example for int enums.",
 			"Values": [
 				{
 					"Name": "FlagRead",
 					"Value": 1,
-					"Docs": "Read\n"
+					"Docs": "Read"
 				},
 				{
 					"Name": "FlagWrite",
 					"Value": 2,
-					"Docs": "Write\n"
+					"Docs": "Write"
 				}
 			]
 		}
@@ -370,7 +370,7 @@
 	"Strings": [
 		{
 			"Name": "Status",
-			"Docs": "Status is an example for a string enum.\n",
+			"Docs": "Status is an example for a string enum.",
 			"Values": [
 				{
 					"Name": "StatusNew",

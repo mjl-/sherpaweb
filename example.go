@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/mjl-/sherpa"
+	"xmjl.nl/sherpa"
 )
 
 var count chan int64

@@ -5,7 +5,7 @@ import (
 	"crypto/sha256"
 	"encoding/base64"
 
-	"github.com/mjl-/sherpa"
+	"xmjl.nl/sherpa"
 )
 
 // Signatures provides functions to sign a message message with a cryptographic hash, and verify a signature is valid.

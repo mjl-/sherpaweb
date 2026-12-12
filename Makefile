@@ -4,7 +4,7 @@ run: backend frontend
 backend:
 	CGO_ENABLED=0 go build
 	CGO_ENABLED=0 go vet
-	CGO_ENABLED=0 go run vendor/github.com/mjl-/sherpadoc/cmd/sherpadoc/*.go Example >embed/example.json
+	CGO_ENABLED=0 go tool sherpadoc Example >embed/example.json
 
 frontend:
 	-mkdir -p work/esgen work/js embed/web/1 2>/dev/null

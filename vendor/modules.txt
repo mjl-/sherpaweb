@@ -4,19 +4,6 @@ github.com/beorn7/perks/quantile
 # github.com/cespare/xxhash/v2 v2.3.0
 ## explicit; go 1.11
 github.com/cespare/xxhash/v2
-# github.com/mjl-/httpinfo v0.0.1
-## explicit; go 1.12
-github.com/mjl-/httpinfo
-# github.com/mjl-/sherpa v0.6.2
-## explicit; go 1.12
-github.com/mjl-/sherpa
-# github.com/mjl-/sherpadoc v0.0.0-20200920182353-760670c84310
-## explicit; go 1.12
-github.com/mjl-/sherpadoc
-github.com/mjl-/sherpadoc/cmd/sherpadoc
-# github.com/mjl-/sherpaprom v0.0.2
-## explicit; go 1.12
-github.com/mjl-/sherpaprom
 # github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822
 ## explicit
 github.com/munnerz/goautoneg
@@ -42,6 +29,9 @@ github.com/prometheus/procfs/internal/fs
 github.com/prometheus/procfs/internal/util
 # golang.org/x/mod v0.37.0
 ## explicit; go 1.25.0
+golang.org/x/mod/internal/lazyregexp
+golang.org/x/mod/modfile
+golang.org/x/mod/module
 golang.org/x/mod/semver
 # golang.org/x/sync v0.22.0
 ## explicit; go 1.25.0
@@ -102,3 +92,16 @@ google.golang.org/protobuf/reflect/protoregistry
 google.golang.org/protobuf/runtime/protoiface
 google.golang.org/protobuf/runtime/protoimpl
 google.golang.org/protobuf/types/known/timestamppb
+# xmjl.nl/httpinfo v0.1.0
+## explicit; go 1.12
+xmjl.nl/httpinfo
+# xmjl.nl/sherpa v0.7.0
+## explicit; go 1.21
+xmjl.nl/sherpa
+# xmjl.nl/sherpadoc v0.0.19
+## explicit; go 1.16
+xmjl.nl/sherpadoc
+xmjl.nl/sherpadoc/cmd/sherpadoc
+# xmjl.nl/sherpaprom v0.0.3
+## explicit; go 1.12
+xmjl.nl/sherpaprom

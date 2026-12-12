@@ -28,11 +28,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mjl-/httpinfo"
-	"github.com/mjl-/sherpa"
-	"github.com/mjl-/sherpadoc"
-	"github.com/mjl-/sherpaprom"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
+
+	"xmjl.nl/httpinfo"
+	"xmjl.nl/sherpa"
+	"xmjl.nl/sherpadoc"
+	"xmjl.nl/sherpaprom"
 )
 
 //go:embed embed/*
