@@ -707,7 +707,7 @@
         } catch (e) {
           alert("Error loading baseURL: " + e.message);
         }
-      })), "Example")), br(), div(button(app.looks.btnPrimary, { type: "submit" }, "Show documentation!")), br(), br(), div(a(app.looks.link, { href: "https://www.ueber.net/who/mjl/sherpa/" }, "sherpa api's"), " | ", a(app.looks.link, { href: "https://github.com/mjl-/sherpaweb/" }, "sherpaweb code")))));
+      })), "Example")), br(), div(button(app.looks.btnPrimary, { type: "submit" }, "Show documentation!")), br(), br(), div(a(app.looks.link, { href: "https://www.ueber.net/who/mjl/sherpa/" }, "sherpa api's"), " | ", a(app.looks.link, { href: "https://pkg.go.dev/xmjl.nl/sherpaweb/" }, "sherpaweb code")))));
     }
     focus() {
     }
@@ -1975,7 +1975,7 @@
           return [nav2, sectionTitle];
         };
         const [nav, sectionItem] = makeNav(doc);
-        const navBox = box(this.app, _style({ minWidth: "10rem" }), nav, div(_style({ padding: "2em .5em .5em .5em", fontSize: ".9em" }), div(a(this.app.looks.link, { href: "https://www.sherpadoc.org/" }, "sherpadoc.org")), div(a(this.app.looks.link, { href: "https://github.com/mjl-/sherpaweb" }, "sherpaweb code")), div(sherpaJSON.version)));
+        const navBox = box(this.app, _style({ minWidth: "10rem" }), nav, div(_style({ padding: "2em .5em .5em .5em", fontSize: ".9em" }), div(a(this.app.looks.link, { href: "https://www.sherpadoc.org/" }, "sherpadoc.org")), div(a(this.app.looks.link, { href: "https://pkg.go.dev/xmjl.nl/sherpaweb" }, "sherpaweb code")), div(sherpaJSON.version)));
         const top = div(this.app.looks.boxPadding, div(_style({
           float: "left"
         }), a(this.app.looks.link, _style({

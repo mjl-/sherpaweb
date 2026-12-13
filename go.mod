@@ -1,4 +1,4 @@
-module github.com/mjl-/sherpaweb
+module xmjl.nl/sherpaweb
 
 go 1.25.0
 

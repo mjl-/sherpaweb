@@ -62,7 +62,7 @@ export default class Intro {
 					dom.div(
 						dom.a(app.looks.link, { href: 'https://www.ueber.net/who/mjl/sherpa/' }, "sherpa api's"),
 						' | ',
-						dom.a(app.looks.link, { href: 'https://github.com/mjl-/sherpaweb/' }, "sherpaweb code"),
+						dom.a(app.looks.link, { href: 'https://pkg.go.dev/xmjl.nl/sherpaweb/' }, "sherpaweb code"),
 					),
 				),
 			),

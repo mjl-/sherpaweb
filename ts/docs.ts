@@ -757,7 +757,7 @@ export default class Docs {
 			dom.div(
 				dom._style({ padding: '2em .5em .5em .5em', fontSize: '.9em' }),
 				dom.div(dom.a(this.app.looks.link, { href: 'https://www.sherpadoc.org/' }, 'sherpadoc.org')),
-				dom.div(dom.a(this.app.looks.link, { href: 'https://github.com/mjl-/sherpaweb' }, 'sherpaweb code')),
+				dom.div(dom.a(this.app.looks.link, { href: 'https://pkg.go.dev/xmjl.nl/sherpaweb' }, 'sherpaweb code')),
 				dom.div(sherpaJSON.version),
 			),
 		)
